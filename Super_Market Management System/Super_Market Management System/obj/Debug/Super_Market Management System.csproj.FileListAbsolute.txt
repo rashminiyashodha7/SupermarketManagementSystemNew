@@ -1,0 +1,36 @@
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.exe.config
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.exe
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.pdb
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\bin\Debug\Guna.UI2.dll
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csprojAssemblyReference.cache
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.LoginForm.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.Properties.Resources.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.GenerateResource.cache
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.CoreCompileInputs.cache
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.CopyComplete
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.exe
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.pdb
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SpalshForm.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.CategoryForm.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.ProductForm.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SellerForm.resources
+C:\Users\acer\source\repos\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SellingForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.exe.config
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.exe
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Mini_Market Management System.pdb
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Guna.UI2.dll
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.AssemblyReference.cache
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.CategoryForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.LoginForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.ProductForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.Properties.Resources.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SellerForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SellingForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market_Management_System.SpalshForm.resources
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.GenerateResource.cache
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.csproj.CoreCompileInputs.cache
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Mar.148EAD2C.Up2Date
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.exe
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\obj\Debug\Mini_Market Management System.pdb
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Guna.Charts.WinForms.dll
+F:\hospital images\New folder\Mini_Market Management System\Mini_Market Management System\Mini_Market Management System\bin\Debug\Guna.Charts.WinForms.xml
